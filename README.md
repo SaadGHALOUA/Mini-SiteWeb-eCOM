@@ -156,7 +156,7 @@ Utilisation du .htaccess pour éviter l’accès direct à certains fichiers sen
 
 4. **Accéder au site dans le navigateur :**
     
-    [http://localhost/Mini-SiteWeb-eCOM-main/index.php]
+    http://localhost/Mini-SiteWeb-eCOM/public/index.php
 
 5. **Les fonctionnalités PHP (connexion, inscription, produits, réclamations, etc.) fonctionnent via le serveur local.**
 
