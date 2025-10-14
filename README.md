@@ -40,39 +40,73 @@ _____________________________________________
 ## Architecture du projet
 
 Mini-SiteWeb-eCOM-main/
+
 │
+
 ├── admin/                 → Tableau de bord d'administration
+
 │   ├── dashboard.php       → Page d’accueil de l’admin (statistiques, résumé)
+
 │   ├── login.php           → Authentification administrateur
+
 │   ├── logout.php          → Déconnexion
+
 │   ├── products.php        → Gestion des produits
+
 │   ├── reclamations.php    → Gestion des réclamations clients
+
 │   ├── users.php           → Gestion des utilisateurs
+
 │   └── admin-styles.css    → Feuille de style dédiée à l’espace admin
+
 │
+
 ├── assets/                 → Ressources statiques partagées
+
 │   ├── css/styles.css      → Style principal du site
+
 │   ├── js/cart.js          → Gestion du panier
+
 │   ├── js/profile.js       → Gestion du profil utilisateur
+
 │   └── images/             → Images produits, icônes et bannières
+
 │
+
 ├── includes/               → Fonctions PHP réutilisables
+
 │   └── profile_functions.php → Fonctions de gestion de profil utilisateur
+
 │
+
 ├── public/                 → Espace client et visiteurs
+
 │   ├── index.php           → Page d’accueil du site
+
 │   ├── kids.php            → Page produits Enfants
+
 │   ├── men.php             → Page produits Hommes
+
 │   ├── women.php           → Page produits Femmes
+
 │   ├── login.php           → Page de connexion utilisateur
+
 │   ├── register.php        → Page d’inscription
+
 │   ├── reclamation.php     → Formulaire de réclamation
+
 │   ├── recherche_produits*.php → Scripts de recherche dynamique
+
 │   ├── logout.php          → Déconnexion utilisateur
+
 │   └── (dossiers produits/) → Contiennent les images produits (men, women, kids)
+
 │
+
 ├── .htaccess               → Gestion des routes et redirections
+
 ├── LICENSE                 → Licence du projet
+
 
 # Fonctionnement général
 
