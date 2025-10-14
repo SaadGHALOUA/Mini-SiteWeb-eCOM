@@ -27,7 +27,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $_SESSION['admin_email'] = $user['email'];
                 header('Location: admin/dashboard.php');
             } else {
-                header('Location: public/index.php');
+                header('Location: index.php');
             }
             exit;
         } else {

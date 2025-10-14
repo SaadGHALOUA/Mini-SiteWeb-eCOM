@@ -184,25 +184,6 @@ $conn->close();
                     </div>
                 </div>
             </div>
-
-            <!-- Quick Actions -->
-            <div class="quick-actions">
-                <h3>Actions Rapides</h3>
-                <div class="action-buttons">
-                    <a href="products.php?action=add" class="btn-primary">
-                        <span class="icon">➕</span>
-                        Ajouter un Produit
-                    </a>
-                    <a href="users.php" class="btn-secondary">
-                        <span class="icon">👥</span>
-                        Gérer les Utilisateurs
-                    </a>
-                    <a href="reclamations.php" class="btn-secondary">
-                        <span class="icon">📝</span>
-                        Voir les Réclamations
-                    </a>
-                </div>
-            </div>
         </main>
     </div>
 </body>

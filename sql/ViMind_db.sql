@@ -220,7 +220,7 @@ CREATE TABLE IF NOT EXISTS utilisateurs (
     role VARCHAR(50) NOT NULL DEFAULT 'user'
 );
 
--- Fake data for utilisateurs (passwords are hashed using bcrypt)
+--  data for utilisateurs (passwords are hashed using bcrypt)
 INSERT INTO utilisateurs (email, mot_de_passe, nom, role) VALUES
 ('admin@visionaryminds.com', '$2y$10$n82tukdpfmon4tXcTt.YB.fLEIRyYOf7a.IRMbaaP9/GCMywX33CO', 'Admin', 'admin'),
 ('saadghaloua@visionaryminds.com', '$2y$10$w26D/PByZDqP8IZ93ll01.qmYqZJ4cykXbMDKKK0L7bgFCunanOmi', 'GHALOUA Saad', 'admin');

@@ -3,7 +3,7 @@ session_start();
 
 // Redirect if already logged in as admin
 if (isset($_SESSION['admin_logged_in']) && $_SESSION['admin_logged_in'] === true) {
-    header('Location: dashboard.php');
+    header('Location: admin/dashboard.php');
     exit;
 }
 
@@ -28,7 +28,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $_SESSION['admin_logged_in'] = true;
                 $_SESSION['admin_username'] = $user['nom'];
                 $_SESSION['admin_email'] = $user['email'];
-                header('Location: dashboard.php');
+                header('Location: admin/dashboard.php');
                 exit;
             } else {
                 $error = 'Mot de passe incorrect.';
@@ -174,7 +174,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         </form>
         
         <div class="back-link">
-            <a href="<?php echo isset($_SERVER['HTTP_REFERER']) && !empty($_SERVER['HTTP_REFERER']) ? $_SERVER['HTTP_REFERER'] : '../index.php'; ?>">← Retour au site</a>
+            <a href="index.php">← Retour au site</a>
         </div>
         
         <div style="margin-top: 30px; padding: 15px; background: #f8f9fa; border-radius: 8px; font-size: 14px; color: #666;">

@@ -1,5 +1,3 @@
-# Dossier `public/`
-
 C’est le cœur du **site e-commerce côté utilisateur**.  
 Toutes les pages accessibles au public se trouvent ici.
 

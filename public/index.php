@@ -12,10 +12,10 @@ if (isset($_SESSION['email'])) {
         if ($result && $result->num_rows > 0) {
             $user = $result->fetch_assoc();
             $userRole = $user['role'] ?? 'user';
-            
-            if ($userRole === 'admin') {
-                header('Location: admin/dashboard.php');
-                exit;
+             
+            if ($userRole === 'admin') {        
+               // header('Location: dashboard.php');
+               // exit;
             }
         }
         $conn->close();

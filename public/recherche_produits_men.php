@@ -1,6 +1,6 @@
 <?php
 session_start();
-include 'profile_functions.php';
+include '../includes/profile_functions.php';
 ?>
 <!DOCTYPE html>
 <html lang="fr">
@@ -20,6 +20,7 @@ include 'profile_functions.php';
                 <li><a href="kids.php">Enfants</a></li>
                 <li><a href="reclamation.php">Réclamation</a></li>
                 <?php echo getUserProfileHTML(); ?>
+                
             </ul>
         </nav>
     </header>

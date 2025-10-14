@@ -1,9 +1,9 @@
 # Simple .htaccess for VISIONARY MINDS e-commerce site
-# Set default index file
-DirectoryIndex index.php index.html
 
+# Set default index file
+
+DirectoryIndex public/index.php 
+ 
 # Redirect index.html to index.php
 RewriteEngine On
-RewriteRule ^index\.html$ index.php [R=301,L]
-
-
+RewriteRule ^index\.html$ public/index.php [R=301,L]

@@ -131,7 +131,7 @@ $conn->close();
                     </a>
                 </li>
                 <li>
-                    <a href="../index.php" class="btn-secondary" style="color:#b46000;">
+                    <a href="index.php" class="btn-secondary" style="color:#b46000;">
                         <span class="icon">🏪</span>
                         Retour à la boutique
                     </a>

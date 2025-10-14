@@ -54,6 +54,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <li><a href="kids.php">Enfants</a></li>
                 <li><a href="reclamation.php">Réclamation</a></li>
                 <?php echo getUserProfileHTML(); ?>
+                
             </ul>
         </nav>
     </header>

@@ -1,3 +1,7 @@
+<?php
+session_start();
+include '../includes/profile_functions.php';
+?>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -14,8 +18,8 @@
                 <li><a href="women.php">Femmes</a></li>
                 <li><a href="men.php">Hommes</a></li>
                 <li><a href="kids.php">Enfants</a></li>
-                <li><a href="login-signup.php">Connexion</a></li>
                 <li><a href="reclamation.php">Réclamation</a></li>
+                <?php echo getUserProfileHTML(); ?>
             </ul>
         </nav>
     </header>

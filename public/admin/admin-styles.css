@@ -239,7 +239,7 @@ body {
 }
 
 /* Buttons */
-.btn-primary, .btn-secondary {
+.btn-primary, .btn-secondary  {
     display: inline-flex;
     align-items: center;
     padding: 12px 20px;
